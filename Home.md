@@ -8,6 +8,5 @@ A quick and easy tool for creating Xact Wave Banks for use in games like Terrari
 
 See the following pages for all the information you'll need on Terraria Midi Player.
 
-* **[[Features]]**
 * **[[Runtime Requirements]]**
 * **[[Credits]]**
