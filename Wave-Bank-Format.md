@@ -190,3 +190,6 @@ __\* Note__: Streaming wave data format will align the beginning of all audio da
 * [FNA-1/WaveBank.cs](https://github.com/markmnl/FNA-1/blob/master/src/Audio/WaveBank.cs)
 * [TExtract/XactExtractor.java](https://github.com/antag99/TExtract/blob/master/TExtract/src/com/github/antag99/textract/extract/XactExtractor.java)
 * [SharpDX/WaveBankReader.cs](https://github.com/sharpdx/Toolkit/blob/master/Source/Toolkit/SharpDX.Toolkit.Audio/WaveBankReader.cs)
+* [lang1991/FBXExporter](https://github.com/lang1991/FBXExporter)
+
+<!-- DirectX tools: [lang1991/FBXExporter/DirectX/Utilities](https://github.com/lang1991/FBXExporter/tree/master/FBXExporter/DirectX/Utilities/bin/x86) -->
